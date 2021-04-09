@@ -13,18 +13,22 @@ ZenithModules can take one of two sets of parameters:<p>
 Set 1: `<name>, <module version>, <loading priority>`<p>
 Set 2: `<name>, <module version>, <loading priority>, <module description>, <module icon>`
 ```
-class MyModule extends ZenithModule {
-   MyModule() {
+class MyModule extends ZenithModule 
+{
+   MyModule() 
+   {
       super("My new module", "1.0", 999);
    }
 
    @Override
-   public void onEnable() {
+   public void onEnable() 
+   {
 
    }
 
    @Override
-   public void onDisable() {
+   public void onDisable() 
+   {
 
    }
 }
