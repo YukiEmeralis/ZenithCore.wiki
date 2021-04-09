@@ -29,6 +29,8 @@ class MyModule extends ZenithModule {
    }
 }
 ```
+The priority argument changes the order that modules will be loaded in. The lower the priority number, the earlier the module will be loaded. For example, a module with priority 12 will be loaded before a module with priority 13.
+
 And that's it! Your module is set up. 
 ## Module utilities
 All modules come with a couple of basic utilities.
