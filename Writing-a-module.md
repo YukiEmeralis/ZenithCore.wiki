@@ -45,7 +45,7 @@ All modules come with a couple of basic utilities.
 
 **ZenithModule#addCommand()**
 - Adds a command to a module. Added commands will be registered on startup, no need to worry about silly `plugin.yml` files. See "[Writing a Zenith command](https://github.com/YukiEmeralis/ZenithCore/wiki/Writing-a-Zenith-command)" for details.
-- Takes 1 argument: '<command>`
+- Takes 1 argument: `<command>`
 
 **ZenithModule#addEvent()**
 - Adds an event listener to a module. Added listeners will be registered on startup without any further input. Write listeners the same way you'd write any other Bukkit listener.
