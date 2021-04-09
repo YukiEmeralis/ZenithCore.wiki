@@ -10,7 +10,7 @@ _Core fundamentals involve modularity, separation, security, stability, and exte
 ## Quick start for developers
 1) Download the latest version of ZenithCore.
 2) Import ZenithCore as a library in your IDE of choice, alongside Spigot.
-3) Write your module.
+3) [Write your module](https://github.com/YukiEmeralis/ZenithCore/wiki/Writing-a-module).
 4) Drop Zenith into your plugins folder.
 5) Run your server.
 6) Drop your module into ./plugins/zenithcore/mods/.
